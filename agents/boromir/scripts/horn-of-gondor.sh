@@ -47,8 +47,13 @@ if [ -f package.json ]; then
         pm=npm
         [ -f pnpm-lock.yaml ] && pm=pnpm
         [ -f yarn.lock ] && pm=yarn
-        # CI=true keeps vitest/jest from entering watch mode
-        run_suite env CI=true "$pm" test
+        # CI=true keeps vitest/jest out of watch mode, which only happens on a terminal;
+        # elsewhere leave it unset so reporters keep showing progress
+        if [ -t 0 ]; then
+            run_suite env CI=true "$pm" test
+        else
+            run_suite "$pm" test </dev/null
+        fi
     fi
 fi
 

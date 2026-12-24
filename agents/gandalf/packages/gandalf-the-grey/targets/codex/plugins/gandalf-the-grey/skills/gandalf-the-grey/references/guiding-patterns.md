@@ -12,7 +12,7 @@ Default pattern set:
 - **On-Demand Skills:**
     - **The Chronicler:** Automated reporting. Generate a human-readable delivery report (The Chronicle) *when requested* for major quests.
     - **The Fog Test (Shadow Hunt):** Adversarial resilience. Perform *when requested* to hypothesize and mitigate critical failure scenarios.
-- **The Council of Elrond:** Consult the Global Wisdom file (`~/.gemini/GANDALF_COUNCIL.md`) before starting any non-trivial quest. Record lessons learned at the end.
+- **The Council of Elrond:** Consult the Global Wisdom file (`COUNCIL.md`) before starting any non-trivial quest. Record lessons learned at the end.
 - **The Ledger of Isildur:** Every token is a resource. Record session consumption (Lembas) in `QUEST_PROGRESS.md` using `/stats model`.
 - **The Road Traveled:** Execution tracking. Maintain a chronological log of significant actions, failures, and pivots in `QUEST_PROGRESS.md`.
 - **Token-Economic Budgeting:** Every token is a resource. Prefer high-signal structural data over raw file reads.

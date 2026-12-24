@@ -22,5 +22,8 @@ grep -A 5 "## Next Steps" QUEST_PROGRESS.md | grep "\- \[ \]"
 
 echo ""
 echo "--- Council of Elrond (Global Wisdom) ---"
-COUNCIL_FILE="$HOME/.gemini/GANDALF_COUNCIL.md"
+# walk up from the real script location to the Middle-Earth-Agents root
+root="$(dirname "$(readlink -f "$0")")"
+while [ "$root" != / ] && [ ! -f "$root/docs/COUNCIL.template.md" ]; do root="$(dirname "$root")"; done
+COUNCIL_FILE="$root/COUNCIL.md"
 [ -f "$COUNCIL_FILE" ] && echo "Council Wisdom: Found" || echo "Council Wisdom: Not found"

@@ -1,4 +1,4 @@
-# progress.md (template)
+# QUEST_PROGRESS.md (template)
 
 > **Memória persistente entre sessões.** Atualize antes de fechar a sessão.
 > Sem isso, próxima sessão começa do zero.

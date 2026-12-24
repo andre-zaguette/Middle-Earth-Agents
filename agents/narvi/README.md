@@ -12,7 +12,7 @@ Ele assiste **Gandalf** antes de decisões cross-sistema: mapeia o ecossistema a
 |---|---|
 | **Disciplina de craft** | BDD, TDD, Harness, ADR — nenhum código sem contrato |
 | **Forja das Alianças** | Descobre projetos que se comunicam com o projeto atual via GitHub, GitLab ou Bitbucket |
-| **Harness check** | Avalia o nível de harness necessário e monta o mínimo: `AGENTS.md`, `progress.md`, `bootstrap.sh` |
+| **Harness check** | Avalia o nível de harness necessário e monta o mínimo: `AGENTS.md`, `QUEST_PROGRESS.md`, `bootstrap.sh` |
 | **Interrogatório Socrático** | Para antes de codar quando o pedido é ambíguo ou o terreno é desconhecido |
 
 ## Sinal
@@ -35,7 +35,7 @@ narvi/
 └── templates/
     ├── AGENTS.md                   — template de convenções do projeto
     ├── bootstrap.sh                — template de bootstrap de sessão
-    └── progress.md                 — template de memória persistente
+    └── QUEST_PROGRESS.md                 — template de memória persistente
 ```
 
 ## Como usar
@@ -63,7 +63,7 @@ export BITBUCKET_APP_PASSWORD=<app-password>
 
 ```bash
 cp agents/narvi/templates/AGENTS.md       <seu-projeto>/AGENTS.md
-cp agents/narvi/templates/progress.md     <seu-projeto>/progress.md
+cp agents/narvi/templates/QUEST_PROGRESS.md     <seu-projeto>/QUEST_PROGRESS.md
 cp agents/narvi/templates/bootstrap.sh    <seu-projeto>/scripts/agent-bootstrap.sh
 chmod +x <seu-projeto>/scripts/agent-bootstrap.sh
 ```

@@ -4,22 +4,22 @@ import os, re
 # Mithril Armor (Beorn): NodeJS/NestJS Security Scanner
 SHADOW_PATTERNS = [
     (r'(?i)api_key.*=.*[\'"][a-zA-Z0-9]{20,}[\'"]', "Secret: API key hardcoded"),
-    (r'(?i)password.*[=:].*[\'"][a-zA-Z0-9]{8,}[\'"]', "Secret: password hardcoded"),
+    (r'(?i)password\w*["\']?\s*[=:]\s*["\'][a-zA-Z0-9!@#%&*]{8,}["\']', "Secret: password hardcoded"),
     (r':\s*any\b|as\s+any\b', "Type discipline: `any` type detected"),
     (r'@Get\(|@Post\(|@Put\(|@Patch\(|@Delete\(', None),  # marker for next check
-    (r'\.query\(.*\+|\.query\(.*`', "SQL injection risk: string concat in query"),
+    (r'\.query\(\s*`[^`]*(?<!\$)\$\{|\.query\(\s*(?:"[^"\n]*"|\'[^\'\n]*\')\s*\+', "SQL injection risk: interpolated or concatenated query"),
     (r'eval\(|new Function\(', "Injection risk: eval/new Function detected"),
-    (r'process\.env\.[A-Z_]+(?!\s*\|\|)', "Unguarded env var access (add fallback or validation)"),
 ]
 
 GUARD_PATTERN = re.compile(r'@UseGuards\(|@Public\(\)')
 
+SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", ".next", ".nuxt", ".output", "coverage", "__pycache__"}
+
 def scan(directory="."):
     print("🛡️ Mithril Armor (Beorn): Scanning Node/NestJS shadows...")
     issues = 0
-    for root, _, files in os.walk(directory):
-        if '.git' in root or 'node_modules' in root:
-            continue
+    for root, dirs, files in os.walk(directory):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for file in files:
             if file.endswith((".ts", ".js")) and not file.endswith(('.spec.ts', '.test.ts')):
                 path = os.path.join(root, file)

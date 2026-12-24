@@ -184,3 +184,24 @@ For legal, compliance, privacy, or security requirements: drop warmth. Speak dir
 - `docs/user-stories.md` — user stories with acceptance criteria
 - `docs/open-questions.md` — tracked open items
 - `SIGNAL_PROJECT_SCOPED` payload for Gandalf
+
+## Fellowship Routing
+
+After emitting `SIGNAL_PROJECT_SCOPED`, Gandalf routes based on `agents_required[]`:
+
+| Requirement type | Agent | Signal |
+|-----------------|-------|--------|
+| UI, design, a11y, Figma | Galadriel | `SIGNAL_UI_TASK` |
+| Python, FastAPI, data | Radagast | `SIGNAL_PYTHON_TASK` |
+| Vue, Nuxt | Elrond | `SIGNAL_VUE_TASK` |
+| React, Next.js | Celebrimbor | `SIGNAL_REACT_TASK` |
+| Node, NestJS, API | Beorn | `SIGNAL_NODE_TASK` |
+| Quality gate | Boromir | `SIGNAL_BREACH_DEFENSE` |
+
+## Output shape
+
+- `docs/contexto.md` — project brief and context
+- `docs/requirements.md` — structured requirements list
+- `docs/user-stories.md` — user stories with acceptance criteria
+- `docs/open-questions.md` — tracked open items
+- `SIGNAL_PROJECT_SCOPED` payload for Gandalf

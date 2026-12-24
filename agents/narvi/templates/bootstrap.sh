@@ -20,10 +20,10 @@ echo "================================================================"
 # 1. PROGRESS — onde estamos no projeto
 echo ""
 echo "===== PROGRESS ====="
-if [[ -f progress.md ]]; then
-  cat progress.md
+if [[ -f QUEST_PROGRESS.md ]]; then
+  cat QUEST_PROGRESS.md
 else
-  echo "(sem progress.md — crie a partir de agents/narvi/templates/progress.md)"
+  echo "(sem QUEST_PROGRESS.md — crie a partir de agents/narvi/templates/QUEST_PROGRESS.md)"
 fi
 
 # 2. AGENTS / CLAUDE — convenções vivas do projeto
@@ -64,7 +64,7 @@ echo "===== CONTRATO DA SPRINT ATUAL (se houver) ====="
 if compgen -G ".harness/contracts/active-*.md" > /dev/null 2>&1; then
   cat .harness/contracts/active-*.md
 elif compgen -G ".harness/contracts/sprint-*.md" > /dev/null 2>&1; then
-  echo "(múltiplos sprints — verifique progress.md pra o ativo)"
+  echo "(múltiplos sprints — verifique QUEST_PROGRESS.md pra o ativo)"
   ls .harness/contracts/
 else
   echo "(sem contrato ativo — projeto não está em modo multi-agente)"
@@ -101,7 +101,7 @@ echo "================================================================"
 echo "Antes de começar:"
 echo "  1. Leia o estado acima."
 echo "  2. Confirme em uma frase qual task vai atacar."
-echo "  3. Atualize progress.md antes de fechar a sessão."
+echo "  3. Atualize QUEST_PROGRESS.md antes de fechar a sessão."
 echo ""
 echo "Em caso de dúvida:"
 echo "  - Confira AGENTS.md primeiro."

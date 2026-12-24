@@ -85,14 +85,14 @@
 
 ## Onde achar mais
 
-- **Roadmap atual:** `progress.md`
+- **Roadmap atual:** `QUEST_PROGRESS.md`
 - **Decisões arquiteturais:** `docs/adrs/`
 - **Contratos da sprint:** `.harness/contracts/`
 
 ## Para o agente
 
 - Sempre comece a sessão rodando `./scripts/agent-bootstrap.sh`.
-- Atualize o `progress.md` antes de fechar a sessão.
+- Atualize o `QUEST_PROGRESS.md` antes de fechar a sessão.
 - Se não conseguir entender uma convenção, **pergunte** em vez de inventar.
 - Aplique as convenções acima rigorosamente em código novo.
 - Para mudanças que parecem violar este arquivo: pare, escreva justificativa, espere humano aprovar.

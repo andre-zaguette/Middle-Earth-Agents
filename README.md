@@ -46,3 +46,16 @@ Invoke Gandalf to map your quest. He will classify the scope and route to the ap
 Quest → Gandalf → [Galadriel | Radagast | Elrond | Celebrimbor | Beorn] → Boromir → merge
                ↘ Narvi (harness audit, BDD setup, cross-project impact map)
 ```
+
+## Install (Claude Code, Codex, Gemini CLI / Antigravity)
+
+Installs 11 agents as skills and subagents, built from one file each in `fellowship/`. Lessons shared across projects go to `COUNCIL.md`, created on first install and not versioned.
+
+```bash
+git clone https://github.com/andre-zaguette/Middle-Earth-Agents.git
+cd Middle-Earth-Agents
+python3 install.py                 # or: --tool codex, --tool gemini, --tool claude
+python3 install.py --uninstall
+```
+
+Requires Python 3.9+ (the tests need 3.11+). The installer symlinks into your home directory and never overwrites existing files. Keep the clone where it is: the links point into it. Run it again after `git pull`.

@@ -109,7 +109,7 @@
       "narvi-discover-allies.sh"
     ],
     "agents/narvi/templates": [
-      "progress.md",
+      "QUEST_PROGRESS.md",
       "bootstrap.sh",
       "AGENTS.md"
     ],

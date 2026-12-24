@@ -11,10 +11,13 @@ SHADOW_PATTERNS = [
     (r'(?<!\w)outline:\s*none|outline:\s*0', "Accessibility risk: outline removed (breaks keyboard focus)"),
 ]
 
+SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", ".next", ".nuxt", ".output", "coverage", "__pycache__"}
+
 def scan(directory="."):
     print("🛡️ Mithril Armor (Galadriel): Scanning for UI shadows...")
     issues = 0
-    for root, _, files in os.walk(directory):
+    for root, dirs, files in os.walk(directory):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for file in files:
             if file.endswith((".css", ".scss", ".vue", ".tsx", ".jsx", ".ts", ".js")):
                 path = os.path.join(root, file)

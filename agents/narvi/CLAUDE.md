@@ -23,7 +23,7 @@ Consulte antes de agir em quests não-triviais:
 
 - `templates/AGENTS.md` — convenções vivas do projeto
 - `templates/bootstrap.sh` — bootstrap de sessão
-- `templates/progress.md` — memória persistente
+- `templates/QUEST_PROGRESS.md` — memória persistente
 
 ## Scripts
 
@@ -34,6 +34,6 @@ Consulte antes de agir em quests não-triviais:
 1. Harness probe sempre primeiro (ver SKILL.md).
 2. Forja das Alianças quando quest é cross-sistema ou Gandalf sinaliza `SIGNAL_CRAFT_FORGE`.
 3. TDD não-negociável. Sensor externo julga — não você.
-4. Atualiza `progress.md` antes de fechar a sessão.
+4. Atualiza `QUEST_PROGRESS.md` antes de fechar a sessão.
 
 *Im Narvi. Hain echant.*

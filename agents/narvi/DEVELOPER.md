@@ -22,7 +22,7 @@ agents/narvi/
 └── templates/
     ├── AGENTS.md                   — template de convenções
     ├── bootstrap.sh                — template de bootstrap
-    └── progress.md                 — template de memória
+    └── QUEST_PROGRESS.md                 — template de memória
 ```
 
 ## Quando usar Narvi
@@ -69,7 +69,7 @@ export BITBUCKET_APP_PASSWORD=<app-password>
 cp agents/narvi/templates/AGENTS.md <seu-projeto>/AGENTS.md
 
 # 2. Copie a memória de sessão
-cp agents/narvi/templates/progress.md <seu-projeto>/progress.md
+cp agents/narvi/templates/QUEST_PROGRESS.md <seu-projeto>/QUEST_PROGRESS.md
 
 # 3. Copie e ative o bootstrap
 cp agents/narvi/templates/bootstrap.sh <seu-projeto>/scripts/agent-bootstrap.sh

@@ -11,12 +11,13 @@ SHADOW_PATTERNS = [
     (r'localStorage\.|sessionStorage\.', "Browser storage in potential SSR context (guard with process.client)"),
 ]
 
+SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", ".next", ".nuxt", ".output", "coverage", "__pycache__"}
+
 def scan(directory="."):
     print("🛡️ Mithril Armor (Elrond): Scanning Vue/Nuxt shadows...")
     issues = 0
-    for root, _, files in os.walk(directory):
-        if '.git' in root or 'node_modules' in root:
-            continue
+    for root, dirs, files in os.walk(directory):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for file in files:
             if file.endswith((".vue", ".ts", ".js")):
                 path = os.path.join(root, file)

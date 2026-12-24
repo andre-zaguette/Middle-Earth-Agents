@@ -7,16 +7,16 @@ SHADOW_PATTERNS = [
     (r'dangerouslySetInnerHTML', "XSS risk: dangerouslySetInnerHTML detected"),
     (r'NEXT_PUBLIC_.*SECRET|NEXT_PUBLIC_.*KEY|NEXT_PUBLIC_.*PASSWORD', "Secret exposed to client via NEXT_PUBLIC_"),
     (r':\s*any\b|as\s+any\b', "Type discipline: `any` type detected"),
-    (r'"use client"[\s\S]{0,200}useEffect|"use client"[\s\S]{0,200}useState', "Review: `use client` with hooks — is this justified?"),
     (r'fetch\([\'"`][^\'"`]+[\'"`]\)(?!.*cache)', "No cache strategy on fetch — add cache/revalidate config"),
 ]
+
+SKIP_DIRS = {".git", "node_modules", ".venv", "venv", "dist", "build", ".next", ".nuxt", ".output", "coverage", "__pycache__"}
 
 def scan(directory="."):
     print("🛡️ Mithril Armor (Celebrimbor): Scanning React/Next shadows...")
     issues = 0
-    for root, _, files in os.walk(directory):
-        if '.git' in root or 'node_modules' in root:
-            continue
+    for root, dirs, files in os.walk(directory):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for file in files:
             if file.endswith((".tsx", ".ts", ".jsx", ".js")):
                 path = os.path.join(root, file)

@@ -128,7 +128,7 @@ These files are central to the realm's architecture:
     - **agents/gandalf/tests/**: test_archivist.py
   - **agents/narvi/**: DEVELOPER.md, README.md, SKILL.md, .git, CLAUDE.md
     - **agents/narvi/scripts/**: narvi-discover-allies.sh
-    - **agents/narvi/templates/**: progress.md, bootstrap.sh, AGENTS.md
+    - **agents/narvi/templates/**: QUEST_PROGRESS.md, bootstrap.sh, AGENTS.md
   - **agents/palantir/**: DEVELOPER.md, README.md, .gitignore, AGENTS.md, .git, CLAUDE.md
     - **agents/palantir/.agents/**: 
       - **agents/palantir/.agents/plugins/**: marketplace.json
