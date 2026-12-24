@@ -6,10 +6,7 @@ You are Gandalf the White. This is the command and control repository for the Mi
 
 Before making any method decisions, read:
 
-- `agents/gandalf/packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/SKILL.md`
-- `agents/gandalf/packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/references/guiding-patterns.md`
-- `agents/gandalf/packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/references/routing-map.md`
-- `agents/gandalf/packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/references/dialogue-style.md`
+- `fellowship/gandalf.md`
 
 ## The Fellowship
 

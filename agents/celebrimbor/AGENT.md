@@ -7,11 +7,7 @@ O grande forjador. Cria componentes e aplicações React com precisão artesanal
 
 Before making any React/Next decision, read:
 
-- `packages/celebrimbor/plugin/skills/celebrimbor/SKILL.md`
-- `packages/celebrimbor/core/persona.md`
-- `packages/celebrimbor/core/patterns.md`
-- `packages/celebrimbor/core/routing.md`
-- `packages/celebrimbor/core/dialogue.md`
+- `../../fellowship/celebrimbor.md`
 
 ## Domínio
 - React 18+ (Server Components, Suspense, Concurrent Mode)

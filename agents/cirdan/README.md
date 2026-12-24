@@ -13,8 +13,6 @@ Garantir que os navios (código) cheguem com segurança aos portos (servidores) 
 - **Vigilância (Observabilidade):** Prometheus, Grafana e Logs.
 
 ## 🏗️ Estrutura do Porto
-- `packages/cirdan/core`: Automação e provisionamento central.
-- `packages/cirdan/plugin`: Integrações para CI/CD e monitoramento.
 - `scripts/`: Ferramentas de manutenção e bootstrap.
 
 ## 📜 Mandatos

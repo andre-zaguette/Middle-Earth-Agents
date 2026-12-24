@@ -16,7 +16,6 @@ agents/narvi/
 ├── CLAUDE.md                       — instruções de carregamento
 ├── DEVELOPER.md                    — este arquivo
 ├── README.md                       — visão geral
-├── SKILL.md                        — skill principal
 ├── scripts/
 │   └── narvi-discover-allies.sh   — Forja das Alianças
 └── templates/

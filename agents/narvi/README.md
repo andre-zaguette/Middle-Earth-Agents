@@ -29,7 +29,6 @@ narvi/
 ├── CLAUDE.md                       — instruções de carregamento
 ├── DEVELOPER.md                    — guia de uso e configuração
 ├── README.md                       — este arquivo
-├── SKILL.md                        — skill principal (guardrails, BDD, TDD, ADR, Forja das Alianças)
 ├── scripts/
 │   └── narvi-discover-allies.sh   — detecta remote e busca projetos aliados
 └── templates/
@@ -85,6 +84,5 @@ Gandalf recebe quest cross-sistema
 
 ## Referências
 
-- `SKILL.md` — skill completa com todos os guardrails e padrões embutidos
 - `DEVELOPER.md` — configuração por plataforma e casos de uso detalhados
 - [Middle-Earth-Agents](https://github.com/andre-zaguette/Middle-Earth-Agents) — repositório principal da fellowship

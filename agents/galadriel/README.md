@@ -43,8 +43,4 @@ Each delivery includes:
 
 Before any design decision, read:
 
-- `packages/galadriel/plugin/skills/galadriel/SKILL.md`
-- `packages/galadriel/core/persona.md`
-- `packages/galadriel/core/patterns.md`
-- `packages/galadriel/core/routing.md`
-- `packages/galadriel/core/dialogue.md`
+- `../../fellowship/galadriel.md`

@@ -5,14 +5,9 @@ Practical guide for using the fellowship in a project. For a system overview see
 ## Prerequisites
 
 ```bash
-git clone --recurse-submodules https://github.com/andre-zaguette/Middle-Earth-Agents.git
+git clone https://github.com/andre-zaguette/Middle-Earth-Agents.git
 cd Middle-Earth-Agents
-```
-
-If you cloned without `--recurse-submodules`:
-
-```bash
-git submodule update --init --recursive
+python3 install.py
 ```
 
 ## Setting up a new project
@@ -30,11 +25,11 @@ This makes `skills/` available to all agents via relative paths.
 Copy the bootstrap templates from Gandalf into your project root:
 
 ```bash
-cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/assets/templates/WIZARD.md <your-project>/
-cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/assets/templates/QUEST_PROGRESS.md <your-project>/
-cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/assets/templates/wizard-bootstrap.sh <your-project>/scripts/
-cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/assets/templates/wizard-mirror.py <your-project>/scripts/
-cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/assets/templates/mithril-armor.py <your-project>/scripts/
+cp agents/gandalf/templates/WIZARD.md <your-project>/
+cp agents/gandalf/templates/QUEST_PROGRESS.md <your-project>/
+cp agents/gandalf/templates/wizard-bootstrap.sh <your-project>/scripts/
+cp agents/gandalf/templates/wizard-mirror.py <your-project>/scripts/
+cp agents/gandalf/templates/mithril-armor.py <your-project>/scripts/
 ```
 
 ### 3. Add Gandalf to your project CLAUDE.md
@@ -43,9 +38,7 @@ cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/asse
 ## Gandalf the White — Orchestrator
 
 Before any decision, read:
-- `<path>/agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/SKILL.md`
-- `<path>/agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/references/guiding-patterns.md`
-- `<path>/agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/references/routing-map.md`
+- `<path>/fellowship/gandalf.md`
 
 Palantír second brain — consult before acting:
 - `<path>/agents/palantir/skills/architecture/SKILL.md`
@@ -59,7 +52,7 @@ Palantír second brain — consult before acting:
 ### 4. Add the Git hook (Gates of Argonath)
 
 ```bash
-cp agents/gandalf/packages/gandalf-the-grey/targets/claude/gandalf-the-grey/assets/templates/gates-of-argonath.sh <your-project>/.git/hooks/pre-commit
+cp agents/gandalf/templates/gates-of-argonath.sh <your-project>/.git/hooks/pre-commit
 chmod +x <your-project>/.git/hooks/pre-commit
 ```
 
@@ -133,7 +126,6 @@ When a quest spans multiple agents (e.g. a new feature needs UI + API + backend)
 
 | Agent | Guide |
 |-------|-------|
-| Gandalf | `agents/gandalf/DEVELOPER.md` |
 | Galadriel | `agents/galadriel/DEVELOPER.md` |
 | Radagast | `agents/radagast/DEVELOPER.md` |
 | Elrond | `agents/elrond/DEVELOPER.md` |

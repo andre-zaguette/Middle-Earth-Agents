@@ -16,7 +16,7 @@ Add to your project `CLAUDE.md`:
 ## Elrond — Vue/Nuxt Agent
 
 Before any Vue/Nuxt decision, read:
-- `<path-to-elrond>/packages/elrond/plugin/skills/elrond/SKILL.md`
+- `<path-to-repo>/fellowship/elrond.md`
 
 Palantír second brain:
 - Architecture / ADR → `<path-to-palantir>/skills/architecture/SKILL.md`

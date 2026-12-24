@@ -7,11 +7,7 @@ O sábio de Valfenda. Especialista em Vue.js e Nuxt, mestre em composição de c
 
 Before making any Vue decision, read:
 
-- `packages/elrond/plugin/skills/elrond/SKILL.md`
-- `packages/elrond/core/persona.md`
-- `packages/elrond/core/patterns.md`
-- `packages/elrond/core/routing.md`
-- `packages/elrond/core/dialogue.md`
+- `../../fellowship/elrond.md`
 
 ## Domínio
 - Vue 3 (Composition API, `<script setup>`, Teleport, Suspense)

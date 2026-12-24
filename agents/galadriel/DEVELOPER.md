@@ -16,7 +16,7 @@ Add to your project `CLAUDE.md`:
 ## Galadriel — UI/UX Agent
 
 Before any design decision, read:
-- `<path-to-galadriel>/packages/galadriel/plugin/skills/galadriel/SKILL.md`
+- `<path-to-repo>/fellowship/galadriel.md`
 
 Palantír second brain:
 - Architecture / ADR → `<path-to-palantir>/skills/architecture/SKILL.md`

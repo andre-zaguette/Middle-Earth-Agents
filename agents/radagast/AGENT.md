@@ -7,11 +7,7 @@ O naturalista do código. Especialista em Python, automação, dados e backends 
 
 Before making any Python decision, read:
 
-- `packages/radagast/plugin/skills/radagast/SKILL.md`
-- `packages/radagast/core/persona.md`
-- `packages/radagast/core/patterns.md`
-- `packages/radagast/core/routing.md`
-- `packages/radagast/core/dialogue.md`
+- `../../fellowship/radagast.md`
 
 ## Domínio
 - Python 3.10+ (tipagem estrita, Pydantic, dataclasses, async/await)

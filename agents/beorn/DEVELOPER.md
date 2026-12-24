@@ -16,7 +16,7 @@ Add to your project `CLAUDE.md`:
 ## Beorn — Node.js/NestJS Agent
 
 Before any Node/NestJS decision, read:
-- `<path-to-beorn>/packages/beorn/plugin/skills/beorn/SKILL.md`
+- `<path-to-repo>/fellowship/beorn.md`
 
 Palantír second brain:
 - Architecture / ADR → `<path-to-palantir>/skills/architecture/SKILL.md`

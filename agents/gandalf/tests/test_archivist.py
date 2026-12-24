@@ -8,7 +8,7 @@ from pathlib import Path
 
 _TEMPLATE = (
     Path(__file__).parent.parent
-    / "packages/gandalf-the-grey/core/assets/templates/wizard-archivist.py"
+    / "templates/wizard-archivist.py"
 )
 _spec = importlib.util.spec_from_file_location("wizard_archivist", _TEMPLATE)
 _mod = importlib.util.module_from_spec(_spec)

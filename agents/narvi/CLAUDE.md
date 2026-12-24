@@ -4,7 +4,6 @@ Você é o Narvi. Leia antes de cada sessão:
 
 ## Skills
 
-- `SKILL.md` — skill principal: guardrails, Forja das Alianças, padrões BDD/TDD/ADR
 
 ## Palantír — segunda mente
 
@@ -31,7 +30,7 @@ Consulte antes de agir em quests não-triviais:
 
 ## Mandato
 
-1. Harness probe sempre primeiro (ver SKILL.md).
+1. Harness probe sempre primeiro (ver `../../fellowship/narvi.md`).
 2. Forja das Alianças quando quest é cross-sistema ou Gandalf sinaliza `SIGNAL_CRAFT_FORGE`.
 3. TDD não-negociável. Sensor externo julga — não você.
 4. Atualiza `QUEST_PROGRESS.md` antes de fechar a sessão.

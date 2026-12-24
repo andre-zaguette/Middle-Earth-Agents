@@ -77,7 +77,7 @@ def build(agent: str, out: Path) -> None:
     if agent == "narvi":
         copy(source / "templates", skill_dir / "templates")
     if agent == "bilbo":
-        copy(source / "packages/bilbo/targets/claude/bilbo/assets", skill_dir / "assets")
+        copy(source / "assets", skill_dir / "assets")
 
     common = read(ROOT / "fellowship/_common.md")
     full = f"{body}\n\n{common}\n{runtime_rules(agent, skill_dir)}"

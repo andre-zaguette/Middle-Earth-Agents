@@ -4,10 +4,7 @@ Read `AGENT.md` for rules, mandates, and protocols.
 
 Before any scoping or documentation decision, read:
 
-- `packages/bilbo/targets/claude/bilbo/SKILL.md`
-- `packages/bilbo/targets/claude/bilbo/references/guiding-patterns.md`
-- `packages/bilbo/targets/claude/bilbo/references/routing-map.md`
-- `packages/bilbo/targets/claude/bilbo/references/dialogue-style.md`
+- `../../../../fellowship/bilbo.md`
 
 ## Palantír — Second Brain
 

@@ -3,20 +3,6 @@
 
 echo "🛡️ The Gates of Argonath: Inspecting the Caravan..."
 
-# 0. Auto-rebuild targets when core files change
-CORE_CHANGED=$(git diff --cached --name-only | grep "^packages/bilbo/core/")
-if [ -n "$CORE_CHANGED" ]; then
-    echo "📜 Core files changed — rebuilding targets..."
-    SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-    python3 "$SCRIPT_DIR/build-bilbo.py"
-    if [ $? -ne 0 ]; then
-        echo "❌ ERROR: build-bilbo.py failed. Fix core files before committing."
-        exit 1
-    fi
-    git add packages/bilbo/plugin/skills/bilbo/ packages/bilbo/targets/claude/bilbo/
-    echo "✅ Targets rebuilt and staged."
-fi
-
 # 1. Check Progress Log
 if [ ! -f QUEST_PROGRESS.md ]; then
     echo "❌ ERROR: QUEST_PROGRESS.md is missing. No documentation shall pass without a record."

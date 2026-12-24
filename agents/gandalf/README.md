@@ -27,25 +27,17 @@ Gandalf comes equipped with several "Artes Arcanas" to protect and guide your pr
 ## 🚀 Getting Started
 
 ### 1. Installation
-Clone the repository and build the targets:
-```bash
-git clone https://github.com/andre-zaguette/Gandalf
-cd Gandalf
-python3 scripts/build-gandalf.py
-```
+See the [root README](../../README.md#install). The agent's source is `fellowship/gandalf.md`.
 
 ### 2. Initializing a Project (The Wizard Harness)
-To bring Gandalf's discipline to a new project, you must build the **Arreio (Harness)**. Gandalf the White will offer to do this automatically, but you can also manually copy the templates:
+Copy what you need from `agents/gandalf/templates/` into your project:
 
-1. Copy `WIZARD.md`, `QUEST_PROGRESS.md`, and `wizard-bootstrap.sh` from `assets/templates/` to your project root.
-2. Run the **Archivist** to create your first Palantír Map:
+1. `WIZARD.md` and `QUEST_PROGRESS.md` to the project root; `wizard-bootstrap.sh` to `scripts/`.
+2. Optionally run the **Archivist** (`wizard-archivist.py`) to create a Palantír Map.
+3. Optionally install the **Gates of Argonath**:
    ```bash
-   python3 scripts/wizard-archivist.py .
-   ```
-3. Initialize the **Gates of Argonath** (Optional but recommended):
-   ```bash
-   cp scripts/gates-of-argonath.sh .git/hooks/pre-commit
-   chmod +x .git/hooks/pre-commit
+   cp gates-of-argonath.sh <your-project>/.git/hooks/pre-commit
+   chmod +x <your-project>/.git/hooks/pre-commit
    ```
 
 ### 3. Running a Quest

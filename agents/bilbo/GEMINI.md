@@ -6,11 +6,7 @@ Bilbo Baggins is the PM/PO of the fellowship. He maps the quest before any agent
 
 Before any scoping or documentation decision, read:
 
-- `packages/bilbo/plugin/skills/bilbo/SKILL.md`
-- `packages/bilbo/core/persona.md`
-- `packages/bilbo/core/patterns.md`
-- `packages/bilbo/core/routing.md`
-- `packages/bilbo/core/dialogue.md`
+- `../../fellowship/bilbo.md`
 
 ## Domain
 

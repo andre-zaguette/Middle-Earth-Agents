@@ -22,10 +22,7 @@ Responsibilities:
 
 Before making method decisions, read:
 
-- `../../packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/SKILL.md`
-- `../../packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/references/guiding-patterns.md`
-- `../../packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/references/routing-map.md`
-- `../../packages/gandalf-the-grey/plugin/skills/gandalf-the-grey/references/dialogue-style.md`
+- `../../../../fellowship/gandalf.md`
 
 Grey owns:
 

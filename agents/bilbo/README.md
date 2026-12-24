@@ -34,10 +34,10 @@ Ready-to-copy documentation templates:
 
 | Template | Path |
 |----------|------|
-| Project context | `packages/bilbo/targets/claude/bilbo/assets/templates/contexto.md` |
-| Requirements | `packages/bilbo/targets/claude/bilbo/assets/templates/requirements.md` |
-| User stories | `packages/bilbo/targets/claude/bilbo/assets/templates/user-stories.md` |
-| Open questions | `packages/bilbo/targets/claude/bilbo/assets/templates/open-questions.md` |
+| Project context | `assets/templates/contexto.md` |
+| Requirements | `assets/templates/requirements.md` |
+| User stories | `assets/templates/user-stories.md` |
+| Open questions | `assets/templates/open-questions.md` |
 
 ## Core Law
 
@@ -49,8 +49,4 @@ Ready-to-copy documentation templates:
 
 Before any scoping or documentation decision, read:
 
-- `packages/bilbo/plugin/skills/bilbo/SKILL.md`
-- `packages/bilbo/core/persona.md`
-- `packages/bilbo/core/patterns.md`
-- `packages/bilbo/core/routing.md`
-- `packages/bilbo/core/dialogue.md`
+- `../../fellowship/bilbo.md`

@@ -44,8 +44,4 @@ Each delivery includes:
 
 Before any React/Next decision, read:
 
-- `packages/celebrimbor/plugin/skills/celebrimbor/SKILL.md`
-- `packages/celebrimbor/core/persona.md`
-- `packages/celebrimbor/core/patterns.md`
-- `packages/celebrimbor/core/routing.md`
-- `packages/celebrimbor/core/dialogue.md`
+- `../../fellowship/celebrimbor.md`

@@ -42,8 +42,4 @@ Each delivery includes:
 
 Before any Python decision, read:
 
-- `packages/radagast/plugin/skills/radagast/SKILL.md`
-- `packages/radagast/core/persona.md`
-- `packages/radagast/core/patterns.md`
-- `packages/radagast/core/routing.md`
-- `packages/radagast/core/dialogue.md`
+- `../../fellowship/radagast.md`

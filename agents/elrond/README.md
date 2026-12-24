@@ -43,8 +43,4 @@ Each delivery includes:
 
 Before any Vue decision, read:
 
-- `packages/elrond/plugin/skills/elrond/SKILL.md`
-- `packages/elrond/core/persona.md`
-- `packages/elrond/core/patterns.md`
-- `packages/elrond/core/routing.md`
-- `packages/elrond/core/dialogue.md`
+- `../../fellowship/elrond.md`

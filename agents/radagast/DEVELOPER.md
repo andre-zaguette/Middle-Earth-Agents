@@ -16,7 +16,7 @@ Add to your project `CLAUDE.md`:
 ## Radagast — Python Agent
 
 Before any Python decision, read:
-- `<path-to-radagast>/packages/radagast/plugin/skills/radagast/SKILL.md`
+- `<path-to-repo>/fellowship/radagast.md`
 
 Palantír second brain:
 - Architecture / ADR → `<path-to-palantir>/skills/architecture/SKILL.md`

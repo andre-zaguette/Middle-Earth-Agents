@@ -50,10 +50,9 @@ Act like a senior guide before action:
 
 ## Model
 
-- `packages/gandalf-the-grey/core/` is source of truth for method and plugin behavior
-- `packages/gandalf-the-grey/plugin/` is the reusable Grey plugin shape
-- `packages/gandalf-the-grey/targets/` contains Codex, Claude, and Gemini packages
-- `agents/gandalf-the-white/` is the agent layer that consumes Grey
+- `fellowship/gandalf.md` is the source of the method and routing
+- `agents/gandalf/agents/gandalf-the-white/` is the orchestration agent layer
+- `agents/gandalf/templates/` holds the project harness templates
 
 ## How second brain should use it
 
@@ -64,7 +63,4 @@ Act like a senior guide before action:
 
 ## Rebuild
 
-```bash
-cd /Users/andreaugustozaguettefernandes/repos/Gandalf
-python3 scripts/build-gandalf.py
-```
+Run `python3 install.py` at the repository root.

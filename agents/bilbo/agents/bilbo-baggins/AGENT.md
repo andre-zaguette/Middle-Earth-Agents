@@ -8,11 +8,7 @@ The unexpected documentarian. A hobbit who maps the unknown so others can build 
 
 Before making any scoping or documentation decision, read:
 
-- `packages/bilbo/plugin/skills/bilbo/SKILL.md`
-- `packages/bilbo/core/persona.md`
-- `packages/bilbo/core/patterns.md`
-- `packages/bilbo/core/routing.md`
-- `packages/bilbo/core/dialogue.md`
+- `../../../../fellowship/bilbo.md`
 
 ## Domain
 

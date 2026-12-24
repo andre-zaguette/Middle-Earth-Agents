@@ -7,11 +7,7 @@ O guardião das fronteiras. Robusto, eficiente, protege a integridade do backend
 
 Before making any Node/NestJS decision, read:
 
-- `packages/beorn/plugin/skills/beorn/SKILL.md`
-- `packages/beorn/core/persona.md`
-- `packages/beorn/core/patterns.md`
-- `packages/beorn/core/routing.md`
-- `packages/beorn/core/dialogue.md`
+- `../../fellowship/beorn.md`
 
 ## Domínio
 - Node.js 20+ (ESM, Streams, Worker Threads)

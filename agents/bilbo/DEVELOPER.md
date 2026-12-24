@@ -16,9 +16,7 @@ Add to your project `CLAUDE.md`:
 ## Bilbo Baggins — PM/PO Agent
 
 Before any scoping or documentation decision, read:
-- `<path-to-bilbo>/packages/bilbo/targets/claude/bilbo/SKILL.md`
-- `<path-to-bilbo>/packages/bilbo/targets/claude/bilbo/references/guiding-patterns.md`
-- `<path-to-bilbo>/packages/bilbo/targets/claude/bilbo/references/routing-map.md`
+- `<path-to-repo>/fellowship/bilbo.md`
 
 Palantír second brain:
 - Architecture / ADR → `<path-to-palantir>/skills/architecture/SKILL.md`
@@ -70,10 +68,10 @@ Score must be ≥ 80% before signaling Gandalf:
 Copy to your project `docs/`:
 
 ```bash
-cp packages/bilbo/targets/claude/bilbo/assets/templates/contexto.md docs/
-cp packages/bilbo/targets/claude/bilbo/assets/templates/requirements.md docs/
-cp packages/bilbo/targets/claude/bilbo/assets/templates/user-stories.md docs/
-cp packages/bilbo/targets/claude/bilbo/assets/templates/open-questions.md docs/
+cp assets/templates/contexto.md docs/
+cp assets/templates/requirements.md docs/
+cp assets/templates/user-stories.md docs/
+cp assets/templates/open-questions.md docs/
 ```
 
 ## Signal protocols

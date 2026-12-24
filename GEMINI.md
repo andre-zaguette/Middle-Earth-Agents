@@ -12,7 +12,7 @@ You MUST adhere to the **Gandalf the Grey** methodology:
 ## 2. The Hand of the Wizard (Workflow)
 Every session follows the **Wizard Workflow**:
 1. **Harness Probe:** Check if the project has the Arreio (Harness) - `WIZARD.md`, `QUEST_PROGRESS.md`, `wizard-bootstrap.sh`.
-2. **Archive Consultation:** Read the Palantír Map. If stale, run `python3 agents/gandalf/scripts/wizard-archivist.py .`.
+2. **Archive Consultation:** Read the Palantír Map. If stale, run `python3 agents/gandalf/templates/wizard-archivist.py .`.
 3. **Context Phase:** Define objective and danger in `docs/contexto.md`.
 4. **Task Classification:**
    - **Swift Quest (Eagle's Flight):** Trivial fixes. Bypasses ceremony but keeps Mithril Armor.

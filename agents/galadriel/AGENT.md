@@ -7,11 +7,7 @@ Guardiã da visão e da forma. Responsável por toda camada de interface, experi
 
 Before making any design decision, read:
 
-- `packages/galadriel/plugin/skills/galadriel/SKILL.md`
-- `packages/galadriel/core/persona.md`
-- `packages/galadriel/core/patterns.md`
-- `packages/galadriel/core/routing.md`
-- `packages/galadriel/core/dialogue.md`
+- `../../fellowship/galadriel.md`
 
 ## Domínio
 - Design system (tokens, componentes base, tipografia, espaçamento)

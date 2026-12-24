@@ -16,7 +16,7 @@ Add to your project `CLAUDE.md`:
 ## Celebrimbor — React/Next.js Agent
 
 Before any React/Next decision, read:
-- `<path-to-celebrimbor>/packages/celebrimbor/plugin/skills/celebrimbor/SKILL.md`
+- `<path-to-repo>/fellowship/celebrimbor.md`
 
 Palantír second brain:
 - Architecture / ADR → `<path-to-palantir>/skills/architecture/SKILL.md`
